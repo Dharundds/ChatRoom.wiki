@@ -1,5 +1,6 @@
-# Centigrade ChatRoom wiki!
+# Centigrade Chatroom Wiki!!!!!!!
 
-## What is this application?
+General Information:
 
-This application is a 
+##What does this application do??
+

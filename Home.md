@@ -7,8 +7,11 @@ This chat app is an ambitious project by the centigrade team. It took us about a
 ## Languages used:
 
  Python3
+
  HTML5
+
  Javascript
+
  CSS
 
 Made with FLASK web framework
